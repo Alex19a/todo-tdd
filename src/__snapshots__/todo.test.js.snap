@@ -1,0 +1,14 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`summarizeTasks формирует сводку по задачам (snapshot) 1`] = `
+{
+  "active": 2,
+  "done": 1,
+  "titles": [
+    "Спроектировать API",
+    "Написать unit-тесты",
+    "Настроить CI",
+  ],
+  "total": 3,
+}
+`;
